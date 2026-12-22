@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://idpemery.github.io/sitemap.xml
